@@ -177,7 +177,7 @@
   {
    "date": "2026-12-15",
    "equity": 100.0,
-   "benchmark": 95.48
+   "benchmark": 95.13
   }
  ],
  "cooldowns": {},
@@ -192,6 +192,6 @@
  },
  "costs_usd": 0.0,
  "started_at": "2026-10-28T16:25:38+01:00",
- "last_run": "2026-12-15T09:54:45+01:00",
+ "last_run": "2026-12-15T12:39:59+01:00",
  "mode": "SIMULAZIONE"
 }
