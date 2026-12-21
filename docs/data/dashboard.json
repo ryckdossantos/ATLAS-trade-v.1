@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-18T20:14:11+01:00",
+ "updated": "2026-12-21T19:10:55+01:00",
  "mode": "SIMULAZIONE",
  "market_open": false,
  "budget": 100,
  "equity": 100.0,
- "benchmark": 98.82,
+ "benchmark": 99.16,
  "halted": false,
  "return_pct": 0.0,
- "benchmark_return_pct": -1.18,
+ "benchmark_return_pct": -0.84,
  "drawdown_pct": 0.0,
  "halt_level": 80.0,
  "trades_closed": 0,
@@ -205,6 +205,11 @@
    "date": "2026-12-18",
    "equity": 100.0,
    "benchmark": 98.82
+  },
+  {
+   "date": "2026-12-21",
+   "equity": 100.0,
+   "benchmark": 99.16
   }
  ],
  "trades": [],
@@ -213,15 +218,15 @@
   {
    "isin": "IE00B4L5Y983",
    "name": "iShares Core MSCI World",
-   "price": 130.155,
-   "date": "2026-12-18",
-   "sma20": 127.3035,
-   "sma50": 128.771,
-   "sma200": 124.0362,
-   "rsi14": 56.7,
-   "atr_pct": 1.38,
-   "mom_20d_pct": 6.06,
-   "from_52w_high_pct": -1.58,
+   "price": 130.605,
+   "date": "2026-12-21",
+   "sma20": 127.326,
+   "sma50": 128.78,
+   "sma200": 124.0385,
+   "rsi14": 57.7,
+   "atr_pct": 1.41,
+   "mom_20d_pct": 6.43,
+   "from_52w_high_pct": -1.24,
    "tm": {
     "p_target": 0.1,
     "p_stop": 8.5,
@@ -232,23 +237,23 @@
     "history": {
      "cases": 29,
      "p_target": 0.0,
-     "p_stop": 13.8,
-     "avg_return_pct": 0.76
+     "p_stop": 10.3,
+     "avg_return_pct": 0.95
     }
    }
   },
   {
    "isin": "IE00B5BMR087",
    "name": "iShares Core S&P 500",
-   "price": 738.6,
-   "date": "2026-12-18",
-   "sma20": 718.579,
-   "sma50": 728.8232,
-   "sma200": 698.8265,
-   "rsi14": 57.8,
-   "atr_pct": 1.53,
-   "mom_20d_pct": 6.42,
-   "from_52w_high_pct": -2.13,
+   "price": 741.16,
+   "date": "2026-12-21",
+   "sma20": 718.707,
+   "sma50": 728.8744,
+   "sma200": 698.8393,
+   "rsi14": 58.7,
+   "atr_pct": 1.57,
+   "mom_20d_pct": 6.79,
+   "from_52w_high_pct": -1.79,
    "tm": {
     "p_target": 0.2,
     "p_stop": 10.7,
@@ -257,25 +262,25 @@
     "worst_5pct": -5.47,
     "simulations": 5000,
     "history": {
-     "cases": 25,
+     "cases": 24,
      "p_target": 0.0,
-     "p_stop": 16.0,
-     "avg_return_pct": 0.66
+     "p_stop": 12.5,
+     "avg_return_pct": 0.93
     }
    }
   },
   {
    "isin": "IE00B53SZB19",
    "name": "iShares Nasdaq 100",
-   "price": 1490.4,
-   "date": "2026-12-18",
-   "sma20": 1413.29,
-   "sma50": 1450.46,
-   "sma200": 1426.891,
+   "price": 1490.6,
+   "date": "2026-12-21",
+   "sma20": 1413.3,
+   "sma50": 1450.464,
+   "sma200": 1426.892,
    "rsi14": 59.7,
-   "atr_pct": 2.22,
-   "mom_20d_pct": 11.04,
-   "from_52w_high_pct": -6.73,
+   "atr_pct": 2.3,
+   "mom_20d_pct": 11.06,
+   "from_52w_high_pct": -6.72,
    "tm": {
     "p_target": 5.8,
     "p_stop": 38.6,
@@ -287,20 +292,20 @@
      "cases": 22,
      "p_target": 13.6,
      "p_stop": 50.0,
-     "avg_return_pct": -0.21
+     "avg_return_pct": -0.19
     }
    }
   },
   {
    "isin": "IE00BKM4GZ66",
    "name": "iShares Core MSCI EM IMI",
-   "price": 44.667,
-   "date": "2026-12-18",
+   "price": 44.666,
+   "date": "2026-12-21",
    "sma20": 43.919,
-   "sma50": 44.7666,
+   "sma50": 44.7665,
    "sma200": 45.7807,
    "rsi14": 52.4,
-   "atr_pct": 1.95,
+   "atr_pct": 1.93,
    "mom_20d_pct": 9.06,
    "from_52w_high_pct": -11.88,
    "tm": {
@@ -314,22 +319,22 @@
      "cases": 23,
      "p_target": 0.0,
      "p_stop": 65.2,
-     "avg_return_pct": -0.24
+     "avg_return_pct": -0.25
     }
    }
   },
   {
    "isin": "IE00B4ND3602",
    "name": "iShares Physical Gold",
-   "price": 66.21,
-   "date": "2026-12-18",
-   "sma20": 65.6345,
-   "sma50": 68.0024,
-   "sma200": 72.5164,
-   "rsi14": 47.7,
-   "atr_pct": 1.83,
-   "mom_20d_pct": 5.78,
-   "from_52w_high_pct": -24.64,
+   "price": 65.71,
+   "date": "2026-12-21",
+   "sma20": 65.6095,
+   "sma50": 67.9924,
+   "sma200": 72.5139,
+   "rsi14": 45.7,
+   "atr_pct": 1.89,
+   "mom_20d_pct": 4.98,
+   "from_52w_high_pct": -25.21,
    "tm": {
     "p_target": 6.5,
     "p_stop": 55.7,
@@ -341,7 +346,7 @@
      "cases": 10,
      "p_target": 0.0,
      "p_stop": 70.0,
-     "avg_return_pct": -4.05
+     "avg_return_pct": -3.75
     }
    }
   }
