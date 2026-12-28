@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:40:38+01:00",
+ "updated": "2026-12-29T00:56:22+01:00",
  "mode": "SIMULAZIONE",
  "market_open": false,
  "budget": 100,
@@ -233,6 +233,11 @@
   },
   {
    "date": "2026-12-28",
+   "equity": 100.0,
+   "benchmark": 100.47
+  },
+  {
+   "date": "2026-12-29",
    "equity": 100.0,
    "benchmark": 100.47
   }
